@@ -5,6 +5,7 @@ import { TopBar } from './components/TopBar'
 import { NetWorthCard } from './components/NetWorthCard'
 import { AccountGroups } from './components/AccountGroups'
 import { SummaryPanel } from './components/SummaryPanel'
+import { ThemeToggle } from './components/ThemeToggle'
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <div className="flex flex-1 flex-col overflow-hidden">
         {/* global utility bar (sits on the dark shell, above the panel) */}
         <div className="flex items-center justify-end gap-3 px-6 py-2.5">
+          <ThemeToggle />
           <button className="grid size-8 place-items-center rounded-md text-muted transition hover:bg-white/5 hover:text-fg">
             <Bell size={17} />
           </button>

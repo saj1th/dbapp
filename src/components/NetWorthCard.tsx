@@ -39,34 +39,34 @@ export function NetWorthCard() {
           <AreaChart data={netWorth.series} margin={{ top: 8, right: 8, left: 8, bottom: 0 }}>
             <defs>
               <linearGradient id="nwFill" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stopColor="#8b5cf6" stopOpacity={0.35} />
-                <stop offset="100%" stopColor="#8b5cf6" stopOpacity={0} />
+                <stop offset="0%" stopColor="var(--color-accent)" stopOpacity={0.35} />
+                <stop offset="100%" stopColor="var(--color-accent)" stopOpacity={0} />
               </linearGradient>
             </defs>
-            <CartesianGrid stroke="#ffffff0d" vertical={false} />
+            <CartesianGrid stroke="var(--color-border)" vertical={false} />
             <XAxis
               dataKey="label"
               tickLine={false}
               axisLine={false}
-              tick={{ fill: '#62626b', fontSize: 12 }}
+              tick={{ fill: 'var(--color-faint)', fontSize: 12 }}
               interval="preserveStartEnd"
             />
             <YAxis
               tickLine={false}
               axisLine={false}
               width={56}
-              tick={{ fill: '#62626b', fontSize: 12 }}
+              tick={{ fill: 'var(--color-faint)', fontSize: 12 }}
               tickFormatter={(v: number) => formatCompact(v)}
               ticks={[-650000, 0, 650000, 1300000, 1950000]}
               domain={[-650000, 1950000]}
             />
             <Tooltip
-              cursor={{ stroke: '#ffffff20' }}
+              cursor={{ stroke: 'var(--color-border-strong)' }}
               contentStyle={{
-                background: '#16161d',
-                border: '1px solid #ffffff1f',
+                background: 'var(--color-surface)',
+                border: '1px solid var(--color-border-strong)',
                 borderRadius: 10,
-                color: '#ededf0',
+                color: 'var(--color-fg)',
                 fontSize: 12,
               }}
               formatter={(value) => [formatMoney(Number(value)), 'Net worth']}
@@ -74,7 +74,7 @@ export function NetWorthCard() {
             <Area
               type="linear"
               dataKey="value"
-              stroke="#8b5cf6"
+              stroke="var(--color-accent)"
               strokeWidth={2.5}
               fill="url(#nwFill)"
               dot={false}
@@ -82,7 +82,7 @@ export function NetWorthCard() {
               animationBegin={150}
               animationDuration={1200}
               animationEasing="ease-out"
-              activeDot={{ r: 4, fill: '#8b5cf6', stroke: '#0b0b0f', strokeWidth: 2 }}
+              activeDot={{ r: 4, fill: 'var(--color-accent)', stroke: 'var(--color-shell)', strokeWidth: 2 }}
             />
           </AreaChart>
         </ResponsiveContainer>

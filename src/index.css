@@ -16,8 +16,40 @@
   --color-positive: #3ecf8e;
   --color-negative: #f87171;
   --color-amber: #e3b341;
+  --color-on-accent: #ffffff;
 
   --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Non-utility tokens that still need to react to the active theme. */
+:root {
+  --btn-login-bg: #2a2348;
+  --btn-login-bg-hover: #352c5a;
+}
+
+/* ── Theme: Ivory & Gold (editorial dark) ──────────────────────────
+   Applied via <html data-theme="ivory-gold">. Overrides the @theme
+   custom properties, so every `bg-accent` / `text-fg` / etc. follows. */
+:root[data-theme='ivory-gold'] {
+  --color-shell: #0c0e12;
+  --color-canvas: #101319;
+  --color-sidebar: #0c0e12;
+  --color-surface: #171a22;
+  --color-surface-2: #1d212b;
+  --color-border: #2a2f3b;
+  --color-border-strong: #3a414f;
+  --color-fg: #ece7d9;
+  --color-muted: #9099a8;
+  --color-faint: #646b7b;
+  --color-accent: #e1b35d;
+  --color-accent-strong: #b98e3e;
+  --color-positive: #74b894;
+  --color-negative: #cf6f63;
+  --color-amber: #e1b35d;
+  --color-on-accent: #231a08;
+
+  --btn-login-bg: #e1b35d;
+  --btn-login-bg-hover: #b98e3e;
 }
 
 @keyframes grow-x {

@@ -9,7 +9,7 @@ export function TopBar() {
           <ArrowsClockwise size={15} />
           Refresh all
         </button>
-        <button className="flex items-center gap-2 rounded-lg bg-accent px-3.5 py-2 text-sm font-medium text-white shadow-[0_1px_0_0_#ffffff20_inset] transition hover:bg-accent-strong">
+        <button className="flex items-center gap-2 rounded-lg bg-accent px-3.5 py-2 text-sm font-medium text-on-accent shadow-[0_1px_0_0_#ffffff20_inset] transition hover:bg-accent-strong">
           <Plus size={16} />
           Add account
         </button>
